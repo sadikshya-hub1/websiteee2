@@ -1,0 +1,473 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sadikshya Nagarkoti | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff8f4;
+            color: #49352d;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #8d5c4a;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        header h2 {
+            font-size: 22px;
+        }
+
+        nav {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd9c9;
+        }
+
+        section {
+            padding: 75px 10%;
+            scroll-margin-top: 75px;
+        }
+
+        h1, h2 {
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 42px;
+        }
+
+        .home {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .home-text {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .home img {
+            width: 280px;
+            height: 340px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 6px solid white;
+            box-shadow: 0 5px 20px #0002;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #a76f58;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+        }
+
+        .button:hover {
+            background: #704333;
+        }
+
+        .about, .skills, .projects, .contact {
+            background: white;
+            margin: 20px auto;
+            border-radius: 15px;
+        }
+
+        .skill {
+            margin: 20px 0;
+        }
+
+        .skill-bar {
+            height: 13px;
+            background: #eadbd3;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .skill-level {
+            height: 100%;
+            background: #a76f58;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .project-card {
+            background: #fff8f4;
+            padding: 20px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 5px 18px #0002;
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 12px;
+        }
+
+        form {
+            max-width: 550px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #cdb8ad;
+            border-radius: 8px;
+            font: inherit;
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        button {
+            padding: 12px 25px;
+            background: #a76f58;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #704333;
+        }
+
+        footer {
+            background: #8d5c4a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            section {
+                padding: 50px 7%;
+            }
+
+            h1 {
+                font-size: 32px;
+            }
+
+            .home {
+                text-align: center;
+                justify-content: center;
+            }
+
+            .home img {
+                width: 230px;
+                height: 280px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h2>Sadikshya</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="home" id="home">
+        <div class="home-text">
+            <h1>Hello, I'm Sadikshya Nagarkoti</h1>
+            <h3>Business Information Technology Student</h3>
+
+            <p>
+                Welcome to my personal portfolio website.
+                I am studying Business Information Technology
+                at Laurea University of Applied Sciences in Finland.
+                I am interested in technology, programming and
+                web development.
+            </p>
+
+            <a href="#about" class="button">Discover More</a>
+        </div>
+
+        <img src="sadik.jpeg" alt="Photo of Sadikshya Nagarkoti">
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>About Me</h2>
+
+        <p>
+            My name is Sadikshya Nagarkoti. I am from Nepal
+            and currently living in Vantaa, Finland.
+            I am a Business Information Technology student
+            at Laurea University of Applied Sciences.
+        </p>
+
+        <br>
+
+        <h3>My Background</h3>
+        <p>
+            I enjoy learning new things and developing my
+            knowledge of computers and technology.
+            I believe that education, practice and creativity
+            are important for personal growth.
+        </p>
+
+        <br>
+
+        <h3>My Languages</h3>
+        <p>Nepali, Hindi and English.</p>
+
+        <br>
+
+        <h3>My Future Goals</h3>
+        <p>
+            My goal is to improve my technical skills,
+            gain practical experience and build a career
+            in the IT field.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills" id="skills">
+        <h2>My Skills</h2>
+
+        <p>
+            I am developing my technical and personal skills
+            through my studies and practical activities.
+        </p>
+
+        <div class="skill">
+            <p>HTML</p>
+            <div class="skill-bar">
+                <div class="skill-level" style="width: 70%;"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>CSS</p>
+            <div class="skill-bar">
+                <div class="skill-level" style="width: 65%;"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>JavaScript</p>
+            <div class="skill-bar">
+                <div class="skill-level" style="width: 40%;"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <p>Microsoft Office</p>
+            <div class="skill-bar">
+                <div class="skill-level" style="width: 75%;"></div>
+            </div>
+        </div>
+
+        <h3>Personal Skills</h3>
+        <p>
+            Communication, teamwork, time management,
+            creativity and willingness to learn.
+        </p>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects" id="projects">
+        <h2>My Projects</h2>
+
+        <p>
+            Here are some examples of projects and topics
+            connected to my learning.
+        </p>
+
+        <br>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <img
+                    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600"
+                    alt="Laptop showing web development work">
+
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                    A personal website created using HTML and CSS
+                    to introduce myself and my skills.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <img
+                    src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=600"
+                    alt="Students working together">
+
+                <h3>Student Collaboration</h3>
+
+                <p>
+                    A project idea about improving communication
+                    and teamwork among students.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <img
+                    src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600"
+                    alt="Coffee shop interior">
+
+                <h3>Brew & Bloom Café</h3>
+
+                <p>
+                    A business idea for a specialty coffee shop
+                    in Finland.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+
+        <p>
+            Thank you for visiting my website.
+            You can contact me using the form below.
+        </p>
+
+        <form id="contactForm">
+            <label for="name">Your Name</label>
+            <input
+                type="text"
+                id="name"
+                placeholder="Sadikshya Nagarkoti"
+                required>
+
+            <label for="email">Your Email</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="sadikshyanagarkoti0@gmail.com"
+                required>
+
+            <label for="message">Your Message</label>
+            <textarea
+                id="message"
+                placeholder="Thank you for your time and consideration"
+                required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© <span id="year"></span> Sadikshya Nagarkoti</p>
+        <p>Created with HTML, CSS and JavaScript</p>
+    </footer>
+
+    <script>
+        // Display current year
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+        // Contact form
+        document.getElementById("contactForm")
+            .addEventListener("submit", function(event) {
+                event.preventDefault();
+
+                const name =
+                    document.getElementById("name").value;
+
+                const email =
+                    document.getElementById("email").value;
+
+                const message =
+                    document.getElementById("message").value;
+
+                const subject = encodeURIComponent(
+                    "Website message from " + name
+                );
+
+                const body = encodeURIComponent(
+                    "Name: " + name +
+                    "\nEmail: " + email +
+                    "\nMessage: " + message
+                );
+
+                window.location.href =
+                    "mailto:YOUR_EMAIL@example.com" +
+                    "?subject=" + subject +
+                    "&body=" + body;
+            });
+    </script>
+
+</body>
+</html>
